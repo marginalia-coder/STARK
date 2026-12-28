@@ -17,22 +17,36 @@ Implemented features:
 - Configurable AI model selection.
 - Initial personality and language correction instructions.
 - Conversation context and short-term session memory.
+- Natural speaker introduction detection.
+- Automatic user profile creation and retrieval.
+- Persistent user profiles using SQLite.
+- Conversational user switching and context isolation.
+- Password-protected administrator authentication.
+- Role-based access control for administrative operations.
+- Administrator-controlled user management and profile deletion.
 - Modular Python architecture.
 
 ## Next milestone
 
-Individual user identification and administration, including separate user profiles, secure administrator authentication, and the foundation for persistent learning memory.
+Persistent and adaptive learning memory. This is to allow Tony to retain individual learning progress, vocabulary, recurring grammatical mistakes, personal interests, and learning preferences across conversations.
 
 ## Technology stack
 
 - Python
 - Groq API
 - GPT-OSS 120B
+- SQLite
 - python-dotenv
 
-## Privacy
+## Privacy and security
 
-API credentials are stored locally and excluded from version control. Conversation history is currently maintained in memory only and is not persistently stored by the application.
+API credentials and local user databases are excluded from version control.
+
+Authentication and administrative operations are processed locally.
+
+Conversational processing uses an external AI provider. Raw conversation history is maintained in memory during active sessions and is not persistently stored by STARK.
+
+Name-based learner identification does not currently constitute secure authentication.
 
 ## Project status
 
